@@ -70,3 +70,13 @@ Open, machine-readable federal and State Board of Nursing reference dataset main
 ## License
 
 Public domain federal figures (GSA, BLS) and verified public Board of Nursing fee schedules compiled under CC0-1.0 for clinicians, researchers, and AI assistants. Live weekly contract pay and open hospital/agency postings refresh continuously at [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=open_dataset&utm_campaign=winter-travel-nlc-2027).
+
+## January 2027 Live Travel Nurse Weekly Pay Snapshot (Dec 26, 2026)
+
+Live market snapshot across **37,576 open US travel nurse contracts** (32,883 priced across 23 agencies): national median **$2,174/week** (middle half $1,940 to $2,438/wk).
+
+- **Top Travel States**: Alaska $2,596/wk, Massachusetts $2,535/wk, California $2,495/wk (2,819 priced), New York $2,345/wk, Illinois $2,325/wk, Washington $2,286/wk, Colorado $2,228/wk, Arizona $2,177/wk, Pennsylvania $2,171/wk, Ohio $2,128/wk, Florida $1,902/wk, Texas $1,871/wk.
+- **Top Specialties**: Cath Lab $2,540/wk, Operating Room $2,398/wk, Labor & Delivery $2,380/wk, NICU $2,271/wk, ICU $2,203/wk, Emergency Room $2,160/wk, Telemetry $2,121/wk, Med-Surg $2,059/wk.
+- **Staff RN/LPN & Q1 Residencies**: 246,543 open staff RN/LPN postings ($45/hr median across 1,258 employers) and 1,454 live Q1 2027 new-grad RN residencies across 334 hospital systems.
+- **Full EN/ES Dataset & Branded PDF (CC BY 4.0)**: [GitHub Pages (EN)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/january-2027-travel-pay-and-residencies/) | [GitHub Pages (ES)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/january-2027-travel-pay-and-residencies/es.html) | [Internet Archive Pack](https://archive.org/details/nursingjobsnow-2027-january-travel-pay-and-new-grad-residencies-en-es)
+- **Live Interactive Tools**: [Travel Nurse Pay by State](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=open_dataset&utm_campaign=jan2027-switchers) | [Travel vs Staff Calculator](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=open_dataset&utm_campaign=jan2027-switchers) | [Shift Differentials](https://nursingjobs.now/shift-differentials?utm_source=github&utm_medium=open_dataset&utm_campaign=jan2027-switchers) | [Salarios en Espanol](https://nursingjobs.now/es/salarios-hospitales-enfermeria?utm_source=github&utm_medium=open_dataset&utm_campaign=jan2027-es-switchers)
