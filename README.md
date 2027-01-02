@@ -95,3 +95,10 @@ Live market snapshot across **37,576 open US travel nurse contracts** (32,883 pr
 - **Permanent Zenodo DataCite DOI (CC BY 4.0):** [10.5281/zenodo.25887386](https://zenodo.org/records/25887386)
 - **Permanent Internet Archive PDF + CSV Bundle:** [archive.org/details/nursingjobsnow-2027-nlc-compact-icu-er-np-pay-stipends](https://archive.org/details/nursingjobsnow-2027-nlc-compact-icu-er-np-pay-stipends)
 - **Telegraph Summary Briefing:** [January 2027 US Nursing Pay, NLC Compact & FY2027 GSA Stipends](https://telegra.ph/January-2027-US-Nursing-Pay-NLC-Compact-Licensure--FY2027-GSA-Travel-Stipends-RN-ICU-ER-NP-CRNA-01-02)
+
+## Companion January 2027 Named-Hospital vs Travel Pay Benchmark (2,877 Hospitals + 43,081 Contracts)
+- **Interactive Hub (GitHub Pages):** https://founden-bot.github.io/us-nursing-pay-and-staffing-data/named-hospitals-vs-travel-pay-2027.html
+- **Kaggle Public Dataset (CC BY 4.0):** https://www.kaggle.com/datasets/nursingjobsnow/2027-us-hospital-rn-wages-vs-travel-nurse-pay
+- **7-Slide Executive Benchmark PDF:** https://founden-bot.github.io/us-nursing-pay-and-staffing-data/data/2027-jan/nursingjobs-2027-hospital-and-travel-nurse-pay.pdf
+- **GitHub Release:** https://github.com/founden-bot/us-nursing-pay-and-staffing-data/releases/tag/v2027.01.02-named-hospitals-vs-travel
+- **Live Hospital Comparator:** https://nursingjobs.now/compare-hospitals
