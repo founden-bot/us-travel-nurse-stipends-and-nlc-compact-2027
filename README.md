@@ -91,3 +91,7 @@ Live market snapshot across **37,576 open US travel nurse contracts** (32,883 pr
   - [`data/2027-us-nursing-specialty-weekly-pay-benchmarks.csv`](data/2027-us-nursing-specialty-weekly-pay-benchmarks.csv) (34 clinical nursing specialties)
   - [`data/fy2027-gsa-january-2027-nurse-stipend-ceilings.csv`](data/fy2027-gsa-january-2027-nurse-stipend-ceilings.csv) (top 100 FY2027 GSA January non-standard metros)
 - **Live Nurse Tools & Keyless MCP:** [Free State Job Alerts](https://nursingjobs.now/job-alerts) | [NLC Compact Take-Home Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder) | [MCP Server Card](https://nursingjobs.now/.well-known/mcp/server-card.json)
+
+- **Permanent Zenodo DataCite DOI (CC BY 4.0):** [10.5281/zenodo.25887386](https://zenodo.org/records/25887386)
+- **Permanent Internet Archive PDF + CSV Bundle:** [archive.org/details/nursingjobsnow-2027-nlc-compact-icu-er-np-pay-stipends](https://archive.org/details/nursingjobsnow-2027-nlc-compact-icu-er-np-pay-stipends)
+- **Telegraph Summary Briefing:** [January 2027 US Nursing Pay, NLC Compact & FY2027 GSA Stipends](https://telegra.ph/January-2027-US-Nursing-Pay-NLC-Compact-Licensure--FY2027-GSA-Travel-Stipends-RN-ICU-ER-NP-CRNA-01-02)
