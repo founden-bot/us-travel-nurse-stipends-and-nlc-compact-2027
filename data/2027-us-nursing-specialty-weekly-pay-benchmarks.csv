@@ -1,0 +1,35 @@
+specialty_slug,specialty_name,role_group,live_jobs_jan2027,jobs_with_posted_pay,travel_agencies_count,p25_weekly_usd,median_weekly_usd,p75_weekly_usd,implied_36hr_blended_hourly_usd,market_verified_3plus_agencies,live_pay_hub_url
+crna,Certified registered nurse anesthetist,nurse-practitioners,72,44,1,5565,6530,7060,181.39,False,https://nursingjobs.now/2027/crna-locum-tenens-pay-2027
+neonatal-nurse-practitioner,Neonatal nurse practitioner,nurse-practitioners,10,10,2,4095,4150.5,4231,115.29,False,https://nursingjobs.now/travel-nurse-pay
+nurse-practitioner,Nurse practitioner,nurse-practitioners,60,26,4,3194,3550,3861.25,98.61,True,https://nursingjobs.now/2027/family-np-fnp-pay-2027
+nurse-educator,Nurse educator,nurses,8,7,5,2709,3112,3323.5,86.44,True,https://nursingjobs.now/travel-nurse-pay
+nurse-manager,Nurse manager,nurses,66,62,20,2494.25,2824,3238,78.44,True,https://nursingjobs.now/travel-nurse-pay
+cath-lab-nurse,Cath lab nurse,nurses,1747,1533,36,2364,2563,2838,71.19,True,https://nursingjobs.now/2027/cath-lab-travel-rn-pay-2027
+nurse-supervisor,Nurse supervisor,nurses,109,97,26,2217,2537,2745,70.47,True,https://nursingjobs.now/travel-nurse-pay
+infusion-nurse,Infusion nurse,nurses,208,177,30,2213,2421,2624,67.25,True,https://nursingjobs.now/travel-nurse-pay
+or-nurse,Operating room nurse,nurses,3652,3194,38,2147.25,2395.5,2663,66.54,True,https://nursingjobs.now/2027/or-travel-rn-pay-2027
+labor-and-delivery-nurse,Labor and delivery nurse,nurses,2141,1977,36,2051,2376,2752,66.0,True,https://nursingjobs.now/2027/labor-and-delivery-travel-rn-pay-2027
+rn-case-manager,RN case manager,nurses,770,730,34,2106.5,2367.5,2665.5,65.76,True,https://nursingjobs.now/travel-nurse-pay
+wound-care-nurse,Wound care nurse,nurses,125,115,29,2173,2356,2596.5,65.44,True,https://nursingjobs.now/travel-nurse-pay
+endoscopy-nurse,Endoscopy nurse,nurses,380,362,33,2051.25,2295,2550.5,63.75,True,https://nursingjobs.now/travel-nurse-pay
+pediatric-nurse,Pediatric nurse,nurses,427,347,31,2032.5,2270,2484,63.06,True,https://nursingjobs.now/travel-nurse-pay
+home-health-nurse,Home health nurse,nurses,610,421,31,2059,2264,2507,62.89,True,https://nursingjobs.now/travel-nurse-pay
+nicu-nurse,NICU nurse,nurses,653,553,33,2025,2254,2533,62.61,True,https://nursingjobs.now/2027/nicu-travel-rn-pay-2027
+icu-nurse,ICU nurse,nurses,6054,5306,38,1970.25,2199.5,2484,61.1,True,https://nursingjobs.now/2027/icu-travel-rn-pay-2027
+oncology-nurse,Oncology nurse,nurses,743,619,34,1963.5,2172,2419.5,60.33,True,https://nursingjobs.now/2027/oncology-travel-rn-pay-2027
+ambulatory-care-nurse,Clinic nurse,nurses,291,274,33,1959.5,2171,2423.75,60.31,True,https://nursingjobs.now/travel-nurse-pay
+er-nurse,Emergency room nurse,nurses,6110,5439,39,1948.5,2159,2368,59.97,True,https://nursingjobs.now/2027/er-travel-rn-pay-2027
+pacu-nurse,PACU nurse,nurses,939,863,37,1912.5,2149,2410.5,59.69,True,https://nursingjobs.now/2027/pacu-travel-rn-pay-2027
+hospice-nurse,Hospice nurse,nurses,107,97,21,1989,2141,2418,59.47,True,https://nursingjobs.now/travel-nurse-pay
+charge-nurse,Charge nurse,nurses,39,39,12,1934,2120,2623.5,58.89,True,https://nursingjobs.now/travel-nurse-pay
+telemetry-nurse,Telemetry nurse,nurses,6541,5684,37,1912,2117,2306,58.81,True,https://nursingjobs.now/2027/telemetry-travel-rn-pay-2027
+registered-nurse,Registered nurse,nurses,3574,3056,38,1896,2089,2326,58.03,True,https://nursingjobs.now/travel-nurse-pay
+dialysis-nurse,Dialysis nurse,nurses,166,150,33,1896.25,2070.5,2209.75,57.51,True,https://nursingjobs.now/2027/dialysis-travel-rn-pay-2027
+med-surg-nurse,Med-surg nurse,nurses,5047,4376,36,1845,2048,2260,56.89,True,https://nursingjobs.now/2027/med-surg-travel-rn-pay-2027
+psychiatric-nurse,Psychiatric nurse,nurses,602,543,35,1820,2003,2166.5,55.64,True,https://nursingjobs.now/2027/psychiatric-rn-behavioral-health-pay-2027
+mother-baby-nurse,Mother-baby nurse,nurses,294,272,33,1609.25,1953,2340.75,54.25,True,https://nursingjobs.now/travel-nurse-pay
+licensed-practical-nurse,Licensed practical nurse,nurses,965,799,34,1293,1463,1609,40.64,True,https://nursingjobs.now/travel-nurse-pay
+dialysis-technician,Dialysis technician,nursing-assistants,11,11,7,1027.5,1122,1567,31.17,True,https://nursingjobs.now/travel-nurse-pay
+medication-aide,Medication aide,nursing-assistants,12,9,7,965,1077,1283,29.92,True,https://nursingjobs.now/travel-nurse-pay
+certified-nursing-assistant,Certified nursing assistant,nursing-assistants,413,321,19,889,1013,1166,28.14,True,https://nursingjobs.now/travel-nurse-pay
+patient-care-technician,Patient care technician,nursing-assistants,18,15,6,981.5,1006,1052.5,27.94,True,https://nursingjobs.now/travel-nurse-pay
