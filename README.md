@@ -80,3 +80,14 @@ Live market snapshot across **37,576 open US travel nurse contracts** (32,883 pr
 - **Staff RN/LPN & Q1 Residencies**: 246,543 open staff RN/LPN postings ($45/hr median across 1,258 employers) and 1,454 live Q1 2027 new-grad RN residencies across 334 hospital systems.
 - **Full EN/ES Dataset & Branded PDF (CC BY 4.0)**: [GitHub Pages (EN)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/january-2027-travel-pay-and-residencies/) | [GitHub Pages (ES)](https://founden-bot.github.io/us-nursing-pay-and-staffing-data/january-2027-travel-pay-and-residencies/es.html) | [Internet Archive Pack](https://archive.org/details/nursingjobsnow-2027-january-travel-pay-and-new-grad-residencies-en-es)
 - **Live Interactive Tools**: [Travel Nurse Pay by State](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=open_dataset&utm_campaign=jan2027-switchers) | [Travel vs Staff Calculator](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=open_dataset&utm_campaign=jan2027-switchers) | [Shift Differentials](https://nursingjobs.now/shift-differentials?utm_source=github&utm_medium=open_dataset&utm_campaign=jan2027-switchers) | [Salarios en Espanol](https://nursingjobs.now/es/salarios-hospitales-enfermeria?utm_source=github&utm_medium=open_dataset&utm_campaign=jan2027-es-switchers)
+
+
+## January 2, 2027 Update: Live ICU, ER, NP, CRNA & 51-State NLC Compact Pay Benchmarks
+
+- **Interactive HTML Hub:** [January 2027 NLC Compact, ICU/ER/NP Pay & FY2027 GSA Stipends](https://founden-bot.github.io/us-travel-nurse-stipends-and-nlc-compact-2027/nlc-icu-er-np-pay-2027.html)
+- **Live Snapshot (43,081 assignments, 41 US agencies):** National Travel RN median **$2,171/wk** ($60.31/hr 36h blended), ICU RN **$2,199.50/wk** (6,054 roles), ER RN **$2,159/wk** (6,110 roles), NP **$3,550/wk**, CRNA **$6,530/wk**.
+- **New CSV Datasets (CC BY 4.0):**
+  - [`data/2027-us-nlc-compact-licensure-and-travel-pay-by-state.csv`](data/2027-us-nlc-compact-licensure-and-travel-pay-by-state.csv) (51 states: NLC compact status, 2027 RN/LPN renewal fees, live travel pay medians, max Jan 2027 GSA ceilings, and direct state alert links)
+  - [`data/2027-us-nursing-specialty-weekly-pay-benchmarks.csv`](data/2027-us-nursing-specialty-weekly-pay-benchmarks.csv) (34 clinical nursing specialties)
+  - [`data/fy2027-gsa-january-2027-nurse-stipend-ceilings.csv`](data/fy2027-gsa-january-2027-nurse-stipend-ceilings.csv) (top 100 FY2027 GSA January non-standard metros)
+- **Live Nurse Tools & Keyless MCP:** [Free State Job Alerts](https://nursingjobs.now/job-alerts) | [NLC Compact Take-Home Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder) | [MCP Server Card](https://nursingjobs.now/.well-known/mcp/server-card.json)
